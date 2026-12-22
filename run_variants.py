@@ -49,11 +49,11 @@ def needs_retry(row,model):
     if row.get('unsupported'): return False
     if model.provider=='cloudflare': return False
     if 'upstream_provider' not in row: return True
-    return any(t in (row.get('err') or '') for t in ['state must be a string','expected string, received null'])
+    return any(t in (row.get('err') or '') for t in ['state must be a string','expected string, received null','missing or null instructions or criteria'])
 
 def invoke(model,state,q,retries=1):
     if (model.model.startswith('respan/') or model.model=='scaledown/classify-1') and not isinstance(state,str): state=json.dumps(state,ensure_ascii=False)
-    if model.model=='scaledown/classify-1' and isinstance(q.get('criteria'),dict): q={**q,'criteria':{k:(k if v is None else v) for k,v in q['criteria'].items()}}
+    if model.model in ('scaledown/classify-1','parallel/decisions-fast') and isinstance(q.get('criteria'),dict): q={**q,'criteria':{k:(k if v is None else v) for k,v in q['criteria'].items()}}
     return call(model.provider,{'state':state,'questions':{'q':q}},model=model.model,retries=retries,timeout=90)
 
 def smoke(model,own,version):

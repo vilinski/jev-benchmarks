@@ -38,5 +38,125 @@
     },
     "reason": "Explicitly excluded by the owner after review: inadequate quality for this comparison; original raw measurements retained.",
     "excluded_at": "2026-10-15T00:11:55.637256+00:00"
+  },
+  {
+    "model": {
+      "key": "GPT-4.1 mini DIY \u00b7 direct",
+      "label": "GPT-4.1 mini DIY",
+      "sub": "openai-chat \u00b7 gpt-4.1-mini \u00b7 token logprobs (max 26 options)",
+      "color": "#7d8593",
+      "provider": "openai-chat",
+      "stem": "v2_gpt_4_1_mini",
+      "price_in": 0.4,
+      "price_out": 1.6,
+      "price_cached": 0.1,
+      "model": "gpt-4.1-mini",
+      "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+      "adapter": "token logprobs (max 26 options)",
+      "identity": "GPT-4.1 mini DIY",
+      "route": "direct"
+    },
+    "reason": "Excluded by the owner on 2026-11-16: public jev-bench accuracy below Celeris-1 Magnus (60.4%); original raw measurements retained.",
+    "excluded_at": "2026-11-16T21:41:56.298194+00:00"
+  },
+  {
+    "model": {
+      "key": "Solar Decide \u00b7 OpenRouter",
+      "label": "Solar Decide",
+      "sub": "openrouter \u00b7 upstage/solar-decide \u00b7 native decision API",
+      "color": "#007f64",
+      "provider": "openrouter",
+      "stem": "v2_upstage_solar_decide",
+      "price_in": 0.05,
+      "price_out": 0.0,
+      "price_cached": 0.05,
+      "model": "upstage/solar-decide",
+      "source": "https://openrouter.ai/upstage/solar-decide",
+      "adapter": "OpenRouter System One; max 26 options on tested route",
+      "identity": "Solar Decide",
+      "route": "OpenRouter"
+    },
+    "reason": "Excluded by the owner on 2026-11-16: public jev-bench accuracy below Celeris-1 Magnus (60.4%); original raw measurements retained.",
+    "excluded_at": "2026-11-16T21:41:56.298194+00:00"
+  },
+  {
+    "model": {
+      "key": "Solar Decide Flash \u00b7 OpenRouter",
+      "label": "Solar Decide Flash",
+      "sub": "openrouter \u00b7 upstage/solar-decide-flash \u00b7 native decision API",
+      "color": "#48a18e",
+      "provider": "openrouter",
+      "stem": "v2_upstage_solar_decide_flash",
+      "price_in": 0.05,
+      "price_out": 0.0,
+      "price_cached": 0.05,
+      "model": "upstage/solar-decide-flash",
+      "source": "https://openrouter.ai/upstage/solar-decide-flash",
+      "adapter": "OpenRouter System One; max 26 options on tested route",
+      "identity": "Solar Decide Flash",
+      "route": "OpenRouter"
+    },
+    "reason": "Excluded by the owner on 2026-11-16: public jev-bench accuracy below Celeris-1 Magnus (60.4%); original raw measurements retained.",
+    "excluded_at": "2026-11-16T21:41:56.298194+00:00"
+  },
+  {
+    "model": {
+      "key": "Tev1 4B \u00b7 OpenRouter",
+      "label": "Tev1 4B",
+      "sub": "openrouter \u00b7 togethercomputer/tev1-4b-experimental \u00b7 native decision API",
+      "color": "#536e44",
+      "provider": "openrouter",
+      "stem": "v2_togethercomputer_tev1_4b_experimental",
+      "price_in": 0.042,
+      "price_out": 0.0,
+      "price_cached": 0.042,
+      "model": "togethercomputer/tev1-4b-experimental",
+      "source": "https://openrouter.ai/togethercomputer/tev1-4b-experimental",
+      "adapter": "OpenRouter System One translation of option-letter model; max 20 options",
+      "identity": "Tev1 4B",
+      "route": "OpenRouter"
+    },
+    "reason": "Excluded by the owner on 2026-11-16: public jev-bench accuracy below Celeris-1 Magnus (60.4%); original raw measurements retained.",
+    "excluded_at": "2026-11-16T21:41:56.298194+00:00"
+  },
+  {
+    "model": {
+      "key": "Celeris-1 \u00b7 direct",
+      "label": "Celeris-1",
+      "sub": "celeris \u00b7 celeris-1 \u00b7 JSON self-reported probabilities; thinking disabled",
+      "color": "#a81e77",
+      "provider": "celeris",
+      "stem": "v3_celeris_1",
+      "price_in": 0.2,
+      "price_out": 0.7,
+      "price_cached": 0.02,
+      "model": "celeris-1",
+      "source": "https://docs.celeris.ai/pricing",
+      "adapter": "JSON self-reported probabilities; thinking disabled",
+      "identity": "Celeris-1",
+      "route": "direct"
+    },
+    "reason": "Excluded by the owner on 2026-12-22: public jev-bench accuracy below 65%; original raw measurements retained.",
+    "excluded_at": "2026-12-22"
+  },
+  {
+    "model": {
+      "key": "Celeris-1 Magnus \u00b7 direct",
+      "label": "Celeris-1 Magnus",
+      "sub": "celeris \u00b7 celeris-1-magnus \u00b7 JSON self-reported probabilities; thinking disabled",
+      "color": "#e861ad",
+      "provider": "celeris",
+      "stem": "v3_celeris_1_magnus",
+      "price_in": 0.2,
+      "price_out": 0.7,
+      "price_cached": 0.02,
+      "model": "celeris-1-magnus",
+      "source": "https://docs.celeris.ai/pricing",
+      "adapter": "JSON self-reported probabilities; thinking disabled",
+      "identity": "Celeris-1 Magnus",
+      "route": "direct"
+    },
+    "reason": "Excluded by the owner on 2026-12-22: public jev-bench accuracy below 65%; original raw measurements retained.",
+    "excluded_at": "2026-12-22"
   }
 ]

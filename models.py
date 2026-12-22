@@ -23,7 +23,7 @@ class Model:
 MODELS = [Model(**row) for row in json.loads((Path(__file__).parent/'model_registry.json').read_text())]
 BY_KEY = {m.key:m for m in MODELS}
 BY_ID = {m.model:m for m in MODELS}
-CHAT = next(m for m in MODELS if m.provider=='openai-chat')
+CHAT = next((m for m in MODELS if m.provider=='openai-chat'), None)
 RESULTS = 'results'
 
 def billed_tokens(row):
